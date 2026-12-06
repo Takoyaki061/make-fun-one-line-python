@@ -1,6 +1,8 @@
 # Best One Line of Python
 
-[![make.fun](https://make.fun/badge/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)
+[![make.fun · u-mfnakmal-best-one-line-of-python-04eb5875](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/Takoyaki061/make-fun-one-line-python/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/Takoyaki061/make-fun-one-line-python/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
 
 Entry for the [Best One Line of Python](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)
 bounty on make.fun ($2, single paid place).
